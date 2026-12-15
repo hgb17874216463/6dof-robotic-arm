@@ -28,4 +28,4 @@
  STM32 HAL 库
  C 语言
 ## 演示视频
-[机械臂功能演示视频]（video/f118d99f6a069e790b629f4cc55ec7ea.mp4）
+[机械臂功能演示视频]（./video/f118d99f6a069e790b629f4cc55ec7ea.mp4）
